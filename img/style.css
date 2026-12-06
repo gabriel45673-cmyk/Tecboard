@@ -1,0 +1,112 @@
+/*Resetando as configurações automáticas*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*Estilo Desktop*/
+
+header img{
+    display: block;
+    margin: 30px 0px 0px 20px;
+}
+
+section img{
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0px auto;
+}
+
+body{
+    background-color: #0E1014;
+    font-family: "poppins";
+    font-size: 24px;
+}
+
+h1{
+    font-family: "unbounded";
+    font-weight: bold;
+    color: #9747FF;
+    font-size: 64px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+p, span, a{
+    color: #FFFFFF;
+}
+
+p{
+    text-align: center;
+    width: 792px;
+    margin: 24px auto;
+}
+
+a{
+    text-decoration: none;
+    background-color: #9747FF;
+    width: 340px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border-radius: 36px;
+    margin: 40px auto;
+}
+
+a:hover{
+    background-color: #8233E8;
+}
+
+
+/* Isso é a criação de uma classe, para inserir a cor dela no conteúdo basta adicionar
+class="cor-branca" no próprio HTML depois de cria-lá no CSS.
+
+.cor-branca{
+    color: #FFFFFF;
+}
+
+Exemplo
+    <H1 class="cor-branca"> */
+
+/* Versão tablet*/
+
+@media(max-width: 768px){
+
+    header img{
+        margin: 65px 0 0 60px;
+    }
+
+    p{
+        width: 648px;
+    }
+}
+
+/* Versão Celular*/
+
+@media(max-width: 375px){
+    header img{
+        margin: 32px 0 0 1%;
+    }
+
+    h1{
+        font-size: 40px;
+    }
+
+    p{
+        font-size: 20px;
+        width: 340px;
+    }
+
+    section img{
+        width: 340px;
+        height: 230px;
+    }
+
+    a{
+        font-size: 20px;
+        width: 251px;
+    }
+}
